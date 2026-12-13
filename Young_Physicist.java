@@ -14,5 +14,6 @@ public class Young_Physicist {
         } else {
             System.out.println("NO");
         }
+        System.out.println("x: " + x + ", y: " + y + ", z: " + z);
     }
 }
