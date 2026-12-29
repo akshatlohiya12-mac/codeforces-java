@@ -9,7 +9,7 @@ public class Presents {
             ans[p] = i;
         }
         for(int i = 1; i<=n; i++) {
-            System.out.println(ans[i]+" ");
+            System.out.println(ans[i]+);
         }
     }
 }
